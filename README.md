@@ -100,5 +100,5 @@ Training and validation loss curves can also help identify overfitting. Actual m
 - [Kermany et al. (2018), Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning](https://doi.org/10.1016/j.cell.2018.02.010)
 
 The dataset is attributed to its original creators and is listed under the CC BY 4.0 license in the Kaggle dataset description.
-<img width="1030" height="1032" alt="image" src="https://github.com/user-attachments/assets/1b5b43eb-5995-41f6-8cf7-29b34ccfad9b" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/1b5b43eb-5995-41f6-8cf7-29b34ccfad9b" />
 
